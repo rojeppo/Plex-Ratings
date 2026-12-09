@@ -5466,6 +5466,10 @@
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           }
         ]
       }
@@ -5586,10 +5590,6 @@
           {
             "name": "Starz",
             "logo": "https://image.tmdb.org/t/p/original/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
-          },
-          {
-            "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
           }
         ]
       }
@@ -5851,10 +5851,6 @@
           {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
-          },
-          {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
           },
           {
             "name": "YouTube TV",
@@ -6988,15 +6984,7 @@
       "imdbId": "tt0108160",
       "type": "movie",
       "poster": "posters/6791.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/858-sleepless-in-seattle/watch?locale=US",
-        "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "6828",
@@ -7463,6 +7451,10 @@
           {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+          },
+          {
+            "name": "Filmzie",
+            "logo": "https://image.tmdb.org/t/p/original/6tVbNdx7Yzvi6LThNW5Wo1yov6A.png"
           },
           {
             "name": "Cineverse",
@@ -8030,10 +8022,6 @@
           {
             "name": "Amazon Prime Video",
             "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
           }
         ]
       }
@@ -8471,6 +8459,10 @@
         "link": "https://www.themoviedb.org/movie/328425-the-gift/watch?locale=US",
         "providers": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "Criterion Channel",
             "logo": "https://image.tmdb.org/t/p/original/32XVilXkVbrwV96O3N5i0rtuyd6.png"
           },
@@ -8685,6 +8677,10 @@
         "link": "https://www.themoviedb.org/movie/50348-the-lincoln-lawyer/watch?locale=US",
         "providers": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "Lionsgate+ Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
           },
@@ -8862,12 +8858,20 @@
             "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           },
           {
+            "name": "JustWatch TV Plus",
+            "logo": "https://image.tmdb.org/t/p/original/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+          },
+          {
             "name": "Magnolia Selects Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/jGDWtSHBVsAAwJbLONwxR0SquXf.png"
           },
           {
             "name": "Monsters and Nightmares Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/pcSzaYgwXvQaoPYqtrPXu6nrEdW.png"
+          },
+          {
+            "name": "JustWatch TV Free",
+            "logo": "https://image.tmdb.org/t/p/original/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
           },
           {
             "name": "Kanopy",
@@ -10490,5 +10494,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-09T02:56:55.530Z"
+  "updatedAt": "2026-12-09T19:30:40.997Z"
 }
