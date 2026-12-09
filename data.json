@@ -836,6 +836,10 @@
           {
             "name": "Adult Swim",
             "logo": "https://image.tmdb.org/t/p/original/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+          },
+          {
+            "name": "Rakuten Viki",
+            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
           }
         ]
       }
@@ -10486,5 +10490,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T17:17:38.194Z"
+  "updatedAt": "2026-12-09T02:56:55.530Z"
 }
