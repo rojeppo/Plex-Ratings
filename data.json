@@ -4808,6 +4808,10 @@
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
           },
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
           },
@@ -4961,10 +4965,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -5676,10 +5676,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/76492-hotel-transylvania/watch?locale=US",
         "providers": [
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          },
           {
             "name": "Peacock Premium",
             "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
@@ -6505,16 +6501,16 @@
             "logo": "https://image.tmdb.org/t/p/original/q63Uzpu7JAs566vA2G23Lk7LcID.png"
           },
           {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          },
-          {
             "name": "Philo",
             "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
           },
           {
             "name": "AMC+ Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/tg5ufQ1GkYDCMxSSxemfeKWcvRe.png"
+          },
+          {
+            "name": "Paramount+ Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
           }
         ]
       }
@@ -6798,15 +6794,7 @@
       "imdbId": "tt0120812",
       "type": "movie",
       "poster": "posters/6378.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/2109-rush-hour/watch?locale=US",
-        "providers": [
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "6382",
@@ -6827,15 +6815,7 @@
       "imdbId": "tt0266915",
       "type": "movie",
       "poster": "posters/6382.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/5175-rush-hour-2/watch?locale=US",
-        "providers": [
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "6586",
@@ -7892,10 +7872,6 @@
             "logo": "https://image.tmdb.org/t/p/original/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
           },
           {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          },
-          {
             "name": "JustWatch TV Free",
             "logo": "https://image.tmdb.org/t/p/original/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
           },
@@ -8143,14 +8119,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/9602-coming-to-america/watch?locale=US",
         "providers": [
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
-          {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-          },
           {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
@@ -9502,14 +9470,6 @@
         "link": "https://www.themoviedb.org/movie/97630-zero-dark-thirty/watch?locale=US",
         "providers": [
           {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Paramount Plus Essential",
-            "logo": "https://image.tmdb.org/t/p/original/uPWQPyF4nqwtfPNmGcFcenU57HG.png"
-          },
-          {
             "name": "Sony Pictures Core Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
           },
@@ -10482,5 +10442,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T11:40:38.132Z"
+  "updatedAt": "2026-12-11T04:50:27.166Z"
 }
