@@ -7429,10 +7429,6 @@
             "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
           },
           {
-            "name": "Filmzie",
-            "logo": "https://image.tmdb.org/t/p/original/6tVbNdx7Yzvi6LThNW5Wo1yov6A.png"
-          },
-          {
             "name": "Cineverse",
             "logo": "https://image.tmdb.org/t/p/original/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
           },
@@ -8422,10 +8418,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/328425-the-gift/watch?locale=US",
         "providers": [
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
           {
             "name": "Criterion Channel",
             "logo": "https://image.tmdb.org/t/p/original/32XVilXkVbrwV96O3N5i0rtuyd6.png"
@@ -10442,5 +10434,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T04:50:27.166Z"
+  "updatedAt": "2026-12-11T22:30:54.638Z"
 }
