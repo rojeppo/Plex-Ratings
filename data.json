@@ -5376,7 +5376,7 @@
       "ratingKey": "8410",
       "title": "The Giant Mechanical Man",
       "year": 2012,
-      "summary": "An offbeat romantic comedy about a silver-painted street performer and the soft spoken zoo worker who falls for him.",
+      "summary": "Tim is a street performer who paints himself metallic and performs as a mechanical figure. He is in a relationship, but they are not a good match. Janice's sister keeps trying to set her up with a self-absorbed self-help author. Janice also gets fired from her job as a substitute teacher for showing little enthusiasm for her assignments. Both are somewhat lost souls. Through different paths, they end up working at the same zoo.",
       "userRating": 10,
       "ratedAt": 1647440100,
       "studio": "Votiv Films",
@@ -5451,11 +5451,11 @@
       "contentRating": "PG-13",
       "duration": 5940442,
       "genres": [
-        "Anime",
         "Fantasy",
         "Science Fiction",
         "Animation",
-        "Adventure"
+        "Adventure",
+        "Comedy"
       ],
       "imdbId": "tt0808506",
       "type": "movie",
@@ -5466,10 +5466,6 @@
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           }
         ]
       }
@@ -7186,7 +7182,7 @@
       "contentRating": "PG",
       "duration": 6105748,
       "genres": [
-        "Children",
+        "Kids",
         "Family",
         "Animation",
         "Action",
@@ -7316,7 +7312,7 @@
       "contentRating": "PG",
       "duration": 6017322,
       "genres": [
-        "Children",
+        "Kids",
         "Family",
         "Animation",
         "Adventure",
@@ -8848,6 +8844,10 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           },
           {
             "name": "Tubi TV",
@@ -10434,5 +10434,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-11T22:30:54.638Z"
+  "updatedAt": "2026-12-12T12:34:28.973Z"
 }
