@@ -77,9 +77,9 @@
       "genres": [
         "Animation",
         "Drama",
+        "Anime",
         "Fantasy",
-        "Music",
-        "Mystery"
+        "Music"
       ],
       "imdbId": "tt21030032",
       "type": "show",
@@ -750,10 +750,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/tv/72517-youkoso-shi-li-zhi-shang-zhu-yi-no-jiao-shi-he/watch?locale=US",
         "providers": [
-          {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
           {
             "name": "Hulu",
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
@@ -1975,7 +1971,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt21975436",
       "type": "show",
@@ -2137,8 +2133,8 @@
         "Animation",
         "Comedy",
         "Romance",
-        "Drama",
-        "Anime"
+        "Anime",
+        "Drama"
       ],
       "imdbId": "tt32333055",
       "type": "show",
@@ -2217,7 +2213,7 @@
       "userRating": 8,
       "ratedAt": 1747099098,
       "studio": "A-1 Pictures",
-      "contentRating": "TV-14",
+      "contentRating": "TV-MA",
       "duration": 1440000,
       "genres": [
         "Thriller",
@@ -2345,9 +2341,9 @@
       "genres": [
         "Romance",
         "Comedy",
-        "Anime",
         "Animation",
-        "Drama"
+        "Drama",
+        "Anime"
       ],
       "imdbId": "tt6402190",
       "type": "show",
@@ -2443,8 +2439,8 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Sci-Fi & Fantasy",
-        "Anime"
+        "Anime",
+        "Sci-Fi & Fantasy"
       ],
       "imdbId": "tt6185782",
       "type": "show",
@@ -2702,7 +2698,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt5626028",
       "type": "show",
@@ -2877,8 +2873,8 @@
         "Animation",
         "Comedy",
         "Romance",
-        "Drama",
-        "Anime"
+        "Anime",
+        "Drama"
       ],
       "imdbId": "tt19848112",
       "type": "show",
@@ -3068,8 +3064,8 @@
         "Romance",
         "Comedy",
         "Animation",
-        "Drama",
-        "Anime"
+        "Anime",
+        "Drama"
       ],
       "imdbId": "tt11448214",
       "type": "show",
@@ -3277,10 +3273,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/tv/230059-yubisakito-lian/watch?locale=US",
         "providers": [
-          {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
           {
             "name": "Hulu",
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
@@ -3494,10 +3486,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/tv/117933-samataimurenda/watch?locale=US",
         "providers": [
-          {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
           {
             "name": "Hulu",
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
@@ -4379,6 +4367,10 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -4638,10 +4630,6 @@
         "link": "https://www.themoviedb.org/movie/670292-the-creator/watch?locale=US",
         "providers": [
           {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
             "name": "Hulu",
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
           }
@@ -4670,10 +4658,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/155-the-dark-knight/watch?locale=US",
         "providers": [
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -4706,10 +4690,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/49026-the-dark-knight-rises/watch?locale=US",
         "providers": [
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
@@ -5765,10 +5745,6 @@
         "link": "https://www.themoviedb.org/movie/2048-i-robot/watch?locale=US",
         "providers": [
           {
-            "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
           },
@@ -5999,10 +5975,6 @@
           {
             "name": "Netflix",
             "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           },
           {
             "name": "Tubi TV",
@@ -7445,6 +7417,10 @@
             "logo": "https://image.tmdb.org/t/p/original/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
           },
           {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+          },
+          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
           }
@@ -7528,10 +7504,10 @@
       "duration": 4960035,
       "genres": [
         "Drama",
-        "Anime",
         "Fantasy",
         "Animation",
-        "Mystery"
+        "Mystery",
+        "Romance"
       ],
       "imdbId": "tt17382524",
       "type": "movie",
@@ -8715,6 +8691,10 @@
             "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
           },
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "Peacock Premium",
             "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
           },
@@ -9552,6 +9532,10 @@
             "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
           },
           {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+          },
+          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
           },
@@ -9792,8 +9776,8 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Sci-Fi & Fantasy",
-        "Anime"
+        "Anime",
+        "Sci-Fi & Fantasy"
       ],
       "imdbId": "tt6653034",
       "type": "episode",
@@ -9901,7 +9885,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt6941178",
       "type": "episode",
@@ -9953,7 +9937,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt8345072",
       "type": "episode",
@@ -10005,7 +9989,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt8828896",
       "type": "episode",
@@ -10057,7 +10041,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt27005527",
       "type": "episode",
@@ -10109,7 +10093,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt32902817",
       "type": "episode",
@@ -10161,7 +10145,7 @@
         "Action",
         "Adventure",
         "Science Fiction",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt33341758",
       "type": "episode",
@@ -10446,5 +10430,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T11:58:33.365Z"
+  "updatedAt": "2026-12-17T17:30:43.645Z"
 }
