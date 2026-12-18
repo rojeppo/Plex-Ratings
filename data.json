@@ -4127,7 +4127,7 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt21929398",
       "type": "show",
@@ -5120,6 +5120,10 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/13195-flawless/watch?locale=US",
         "providers": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
           {
             "name": "Amazon Prime Video",
             "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
@@ -7424,10 +7428,6 @@
           {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
-          },
-          {
-            "name": "Filmzie",
-            "logo": "https://image.tmdb.org/t/p/original/6tVbNdx7Yzvi6LThNW5Wo1yov6A.png"
           },
           {
             "name": "Cineverse",
@@ -10431,5 +10431,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T11:40:46.698Z"
+  "updatedAt": "2026-12-18T16:58:40.534Z"
 }
