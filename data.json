@@ -4127,7 +4127,7 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Anime"
+        "Sci-Fi & Fantasy"
       ],
       "imdbId": "tt21929398",
       "type": "show",
@@ -9502,7 +9502,7 @@
       "ratedAt": 1795386629,
       "studio": "Lionsgate",
       "contentRating": "PG-13",
-      "duration": 9540000,
+      "duration": 9495648,
       "genres": [
         "Action",
         "Adventure",
@@ -10431,5 +10431,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T16:58:40.534Z"
+  "updatedAt": "2026-12-18T21:20:56.778Z"
 }
