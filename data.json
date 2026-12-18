@@ -4127,7 +4127,7 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Anime"
+        "Sci-Fi & Fantasy"
       ],
       "imdbId": "tt21929398",
       "type": "show",
@@ -5302,6 +5302,39 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ]
+      }
+    },
+    {
+      "ratingKey": "31649",
+      "title": "The Garden of Words",
+      "year": 2013,
+      "summary": "On a rainy morning in Tokyo, 15-year-old Takao, an aspiring shoemaker, decides to skip class to sketch designs in a beautiful garden. This is where he meets Yukari, a beautiful yet mysterious woman. They strike an unlikely friendship.",
+      "userRating": 8,
+      "ratedAt": 1797582604,
+      "studio": "CoMix Wave Films",
+      "contentRating": "PG-13",
+      "duration": 2760960,
+      "genres": [
+        "Drama",
+        "Romance",
+        "Anime",
+        "Animation"
+      ],
+      "imdbId": "tt2591814",
+      "type": "movie",
+      "poster": "posters/31649.jpg",
+      "whereToWatch": {
+        "link": "https://www.themoviedb.org/movie/198375-yan-no-ye-no-ting/watch?locale=US",
+        "providers": [
+          {
+            "name": "HiDive",
+            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+          },
+          {
+            "name": "Kanopy",
+            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
           }
         ]
       }
@@ -10398,5 +10431,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T02:51:46.962Z"
+  "updatedAt": "2026-12-18T11:40:46.698Z"
 }
