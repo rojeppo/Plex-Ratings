@@ -5842,10 +5842,6 @@
             "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
           },
           {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
-          },
-          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
           },
@@ -7432,10 +7428,6 @@
           {
             "name": "Cineverse",
             "logo": "https://image.tmdb.org/t/p/original/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           },
           {
             "name": "Tubi TV",
@@ -9136,6 +9128,10 @@
             "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
           },
           {
+            "name": "VIX ",
+            "logo": "https://image.tmdb.org/t/p/original/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
+          },
+          {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
           },
@@ -10431,5 +10427,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T02:48:23.590Z"
+  "updatedAt": "2026-12-19T11:06:44.451Z"
 }
