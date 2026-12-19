@@ -3432,7 +3432,7 @@
         "Comedy",
         "Animation",
         "Fantasy",
-        "Sci-Fi & Fantasy"
+        "Anime"
       ],
       "imdbId": "tt31975268",
       "type": "show",
@@ -3781,9 +3781,9 @@
       "genres": [
         "Comedy",
         "Animation",
+        "Anime",
         "Drama",
-        "Romance",
-        "Anime"
+        "Romance"
       ],
       "imdbId": "tt12464182",
       "type": "show",
@@ -3857,9 +3857,9 @@
       "genres": [
         "Romance",
         "Drama",
-        "Anime",
         "Animation",
-        "Fantasy"
+        "Fantasy",
+        "Science Fiction"
       ],
       "imdbId": "tt7078180",
       "type": "show",
@@ -4351,10 +4351,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -5399,8 +5395,16 @@
             "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           },
           {
+            "name": "Peacock Premium",
+            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+          },
+          {
             "name": "Starz Apple TV channel",
             "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+          },
+          {
+            "name": "Peacock Premium Plus",
+            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
           },
           {
             "name": "Kanopy",
@@ -6345,6 +6349,10 @@
           {
             "name": "Hulu",
             "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -8634,6 +8642,10 @@
         "link": "https://www.themoviedb.org/movie/50348-the-lincoln-lawyer/watch?locale=US",
         "providers": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+          },
+          {
             "name": "Lionsgate+ Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
           },
@@ -10368,9 +10380,9 @@
       "genres": [
         "Comedy",
         "Animation",
+        "Anime",
         "Drama",
-        "Romance",
-        "Anime"
+        "Romance"
       ],
       "imdbId": "tt23629820",
       "type": "episode",
@@ -10427,5 +10439,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-19T11:06:44.451Z"
+  "updatedAt": "2026-12-19T16:06:16.230Z"
 }
