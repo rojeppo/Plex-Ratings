@@ -1015,6 +1015,40 @@
       }
     },
     {
+      "ratingKey": "37047",
+      "title": "The Eminence in Shadow",
+      "year": 2022,
+      "summary": "When Cid is isekai'd to another world, he creates an underground organization to live out a fight against a made-up cult. Little does he know the cult is real, and they're not happy his power fantasy just impeded their plans.",
+      "userRating": 8,
+      "ratedAt": 1797766876,
+      "studio": "Nexus",
+      "contentRating": "TV-MA",
+      "duration": 1440000,
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "imdbId": "tt14115938",
+      "type": "show",
+      "poster": "posters/37047.jpg",
+      "whereToWatch": {
+        "link": "https://www.themoviedb.org/tv/119495-yin-no-shi-li-zhe-ninaritakute/watch?locale=US",
+        "providers": [
+          {
+            "name": "Hulu",
+            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+          },
+          {
+            "name": "HiDive",
+            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+          }
+        ]
+      }
+    },
+    {
       "ratingKey": "17156",
       "title": "Eureka Seven",
       "year": 2005,
@@ -5427,10 +5461,6 @@
             "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
           },
           {
-            "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
-          },
-          {
             "name": "The CW",
             "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
           },
@@ -7104,10 +7134,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -8173,7 +8199,7 @@
       "ratingKey": "11574",
       "title": "Drive",
       "year": 2011,
-      "summary": "Driver is a skilled Hollywood stuntman who moonlights as a getaway driver for criminals. Though he projects an icy exterior, lately he's been warming up to a pretty neighbor named Irene and her young son, Benicio. When Irene's husband gets out of jail, he enlists Driver's help in a million-dollar heist. The job goes horribly wrong, and Driver must risk his life to protect Irene and Benicio from the vengeful masterminds behind the robbery.",
+      "summary": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
       "userRating": 8,
       "ratedAt": 1690873053,
       "studio": "FilmDistrict",
@@ -8387,7 +8413,7 @@
       "summary": "Nicky Spurgeon is an extremely accomplished con man who takes an amateur con artist, Jess, under his wing. Nicky and Jess become romantically involved, and with Nicky's profession of being a liar and a cheater for a living, he realizes that deception and love are things that don't go together. They split, only to see each other three years later... And things get messy.",
       "userRating": 7,
       "ratedAt": 1667899536,
-      "studio": "RatPac Entertainment",
+      "studio": "Zaftig Films",
       "contentRating": "R",
       "duration": 6284242,
       "genres": [
@@ -8869,6 +8895,10 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           },
           {
             "name": "Tubi TV",
@@ -9571,10 +9601,6 @@
           {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
           },
           {
             "name": "Tubi TV",
@@ -10447,5 +10473,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T11:16:23.255Z"
+  "updatedAt": "2026-12-20T16:23:31.969Z"
 }
