@@ -5461,6 +5461,10 @@
             "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
           },
           {
+            "name": "The Roku Channel",
+            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+          },
+          {
             "name": "The CW",
             "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
           },
@@ -8897,10 +8901,6 @@
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
           },
           {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
-          },
-          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
           }
@@ -10473,5 +10473,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T02:48:27.099Z"
+  "updatedAt": "2026-12-21T13:38:21.822Z"
 }
