@@ -4419,10 +4419,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -6309,6 +6305,10 @@
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
           },
           {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+          },
+          {
             "name": "Pluto TV",
             "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
           },
@@ -7138,6 +7138,10 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -7539,6 +7543,10 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           },
           {
             "name": "YouTube Free",
@@ -7943,6 +7951,10 @@
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
           },
           {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+          },
+          {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
           }
@@ -8177,10 +8189,6 @@
           {
             "name": "fuboTV",
             "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
-          },
-          {
-            "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
           },
           {
             "name": "YouTube TV",
@@ -9190,6 +9198,10 @@
             "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
           },
           {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+          },
+          {
             "name": "VIX ",
             "logo": "https://image.tmdb.org/t/p/original/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
           },
@@ -9272,6 +9284,10 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           },
           {
             "name": "Pluto TV",
@@ -10493,5 +10509,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T12:51:54.788Z"
+  "updatedAt": "2026-12-24T22:15:53.588Z"
 }
