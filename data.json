@@ -832,6 +832,10 @@
           {
             "name": "Rakuten Viki",
             "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -1360,6 +1364,10 @@
           {
             "name": "Crunchyroll",
             "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           },
           {
             "name": "Amasian TV",
@@ -2751,6 +2759,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -5045,6 +5057,10 @@
         "link": "https://www.themoviedb.org/movie/9799-the-fast-and-the-furious/watch?locale=US",
         "providers": [
           {
+            "name": "Peacock Premium",
+            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+          },
+          {
             "name": "Philo",
             "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
           },
@@ -5268,10 +5284,6 @@
           {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
-          },
-          {
-            "name": "FXNow",
-            "logo": "https://image.tmdb.org/t/p/original/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
           }
         ]
       }
@@ -5302,10 +5314,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
           }
         ]
       }
@@ -10000,6 +10008,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10048,6 +10060,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10096,6 +10112,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10144,6 +10164,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10192,6 +10216,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10240,6 +10268,10 @@
           {
             "name": "Tencent Video",
             "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+          },
+          {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           }
         ]
       }
@@ -10493,5 +10525,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T12:43:14.760Z"
+  "updatedAt": "2026-12-25T22:14:33.528Z"
 }
