@@ -6040,10 +6040,6 @@
         "link": "https://www.themoviedb.org/movie/38575-the-karate-kid/watch?locale=US",
         "providers": [
           {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
           }
@@ -7545,10 +7541,6 @@
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
           },
           {
-            "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
-          },
-          {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
           },
@@ -7949,10 +7941,6 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
-          },
-          {
-            "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
           },
           {
             "name": "Plex",
@@ -10525,5 +10513,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T03:30:41.913Z"
+  "updatedAt": "2026-12-26T17:18:21.838Z"
 }
