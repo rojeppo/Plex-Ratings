@@ -25,7 +25,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -55,11 +55,11 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -89,15 +89,15 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -157,7 +157,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -186,7 +186,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -266,7 +266,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -296,7 +296,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -326,7 +326,7 @@
         "providers": [
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           }
         ]
       }
@@ -356,7 +356,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -386,7 +386,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -416,11 +416,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -450,7 +450,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -501,7 +501,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -531,7 +531,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -590,7 +590,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -650,11 +650,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -811,31 +811,31 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Adult Swim",
-            "logo": "https://image.tmdb.org/t/p/original/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+            "logo": "https://image.tmdb.org/t/p/original/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -865,11 +865,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -929,19 +929,19 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -971,7 +971,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1001,19 +1001,19 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           }
         ]
       }
@@ -1043,11 +1043,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -1099,11 +1099,11 @@
         "providers": [
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           }
         ]
       }
@@ -1155,15 +1155,15 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Hidive Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/63UDiSB2rJAEUaxUXTNZbGNnjRm.png"
+            "logo": "https://image.tmdb.org/t/p/original/530M1lCLehcMT8868SBKGH79l1f.png"
           }
         ]
       }
@@ -1193,11 +1193,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1227,7 +1227,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1287,15 +1287,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1355,23 +1355,23 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           },
           {
             "name": "Amasian TV",
-            "logo": "https://image.tmdb.org/t/p/original/gnmo98waJ6PHt9uKZaTo8Wq95Ky.png"
+            "logo": "https://image.tmdb.org/t/p/original/vZy1ren7jmJ4nnRBgA3tDNZ24gI.png"
           }
         ]
       }
@@ -1401,15 +1401,15 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Adult Swim",
-            "logo": "https://image.tmdb.org/t/p/original/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+            "logo": "https://image.tmdb.org/t/p/original/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png"
           }
         ]
       }
@@ -1439,7 +1439,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1468,7 +1468,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1497,7 +1497,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1527,19 +1527,19 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           }
         ]
       }
@@ -1569,7 +1569,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1598,7 +1598,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1661,7 +1661,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1691,35 +1691,35 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -1749,7 +1749,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1808,11 +1808,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -1871,11 +1871,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -1905,15 +1905,15 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           },
           {
             "name": "Hidive Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/63UDiSB2rJAEUaxUXTNZbGNnjRm.png"
+            "logo": "https://image.tmdb.org/t/p/original/530M1lCLehcMT8868SBKGH79l1f.png"
           }
         ]
       }
@@ -1943,19 +1943,19 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -1985,7 +1985,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2015,7 +2015,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2067,7 +2067,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2118,7 +2118,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2148,7 +2148,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2200,7 +2200,7 @@
         "providers": [
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -2230,11 +2230,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2294,7 +2294,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2357,7 +2357,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2387,7 +2387,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2417,15 +2417,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2454,7 +2454,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2484,11 +2484,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2556,7 +2556,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2586,11 +2586,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2742,27 +2742,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -2918,7 +2918,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -2977,7 +2977,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3007,15 +3007,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           }
         ]
       }
@@ -3045,7 +3045,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3075,11 +3075,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3109,11 +3109,11 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           }
         ]
       }
@@ -3222,7 +3222,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3250,7 +3250,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3309,11 +3309,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3372,7 +3372,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3432,7 +3432,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3462,7 +3462,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3492,7 +3492,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3522,7 +3522,7 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           }
         ]
       }
@@ -3552,15 +3552,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           }
         ]
       }
@@ -3623,7 +3623,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3652,19 +3652,19 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -3728,11 +3728,11 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Crunchyroll Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/qHLLmKo7udRgiSnIASVTwP2IxfJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
           }
         ]
       }
@@ -3813,7 +3813,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -3873,23 +3873,23 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -3919,7 +3919,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -3969,7 +3969,7 @@
         "providers": [
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -3999,15 +3999,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Adult Swim",
-            "logo": "https://image.tmdb.org/t/p/original/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+            "logo": "https://image.tmdb.org/t/p/original/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png"
           }
         ]
       }
@@ -4057,7 +4057,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -4156,7 +4156,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       },
@@ -4187,7 +4187,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       },
@@ -4281,7 +4281,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4310,7 +4310,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4340,7 +4340,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -4400,7 +4400,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4430,7 +4430,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4460,7 +4460,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4488,7 +4488,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -4517,31 +4517,31 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -4627,11 +4627,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+            "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
           }
         ]
       }
@@ -4682,11 +4682,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -4714,11 +4714,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -4748,11 +4748,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+            "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
           }
         ]
       }
@@ -4856,11 +4856,11 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -4887,15 +4887,15 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "FXNow",
-            "logo": "https://image.tmdb.org/t/p/original/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
+            "logo": "https://image.tmdb.org/t/p/original/hKMr0q8EBEKh9BbMwlvZMHuf2FL.png"
           }
         ]
       }
@@ -4924,23 +4924,23 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "TNT",
-            "logo": "https://image.tmdb.org/t/p/original/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
+            "logo": "https://image.tmdb.org/t/p/original/fDguQ0cx862upPkZGpnX4MBAdPV.png"
           },
           {
             "name": "TBS",
-            "logo": "https://image.tmdb.org/t/p/original/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
+            "logo": "https://image.tmdb.org/t/p/original/rjWg8HVRMuJpznrlD8r28dbMEYi.png"
           },
           {
             "name": "tru TV",
-            "logo": "https://image.tmdb.org/t/p/original/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
+            "logo": "https://image.tmdb.org/t/p/original/1A9hg2zYTkr56N9rydlf6Y6gex0.png"
           }
         ]
       }
@@ -4970,7 +4970,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -4998,11 +4998,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -5058,15 +5058,15 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "Starz",
-            "logo": "https://image.tmdb.org/t/p/original/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
+            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
           }
         ]
       }
@@ -5096,11 +5096,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -5128,15 +5128,15 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -5172,23 +5172,23 @@
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Magnolia Selects Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/jGDWtSHBVsAAwJbLONwxR0SquXf.png"
+            "logo": "https://image.tmdb.org/t/p/original/wa47u0PUumQhlYISZdjIk6RMIc8.png"
           },
           {
             "name": "Warriors and Gangsters Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/tYRiW2QvjPtCbBhRVYFUyyfApVl.png"
+            "logo": "https://image.tmdb.org/t/p/original/dbJXIwws47A5pKvLkFpndXqAMMB.png"
           },
           {
             "name": "JustWatch TV Free",
-            "logo": "https://image.tmdb.org/t/p/original/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
+            "logo": "https://image.tmdb.org/t/p/original/83PO4RY6RRJ7QcnTcax5krlBlL3.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
@@ -5196,19 +5196,19 @@
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Tubi TV",
@@ -5241,11 +5241,11 @@
         "providers": [
           {
             "name": "Howdy Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+            "logo": "https://image.tmdb.org/t/p/original/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -5275,15 +5275,15 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -5313,7 +5313,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -5343,11 +5343,11 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -5376,11 +5376,11 @@
         "providers": [
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           }
         ]
       }
@@ -5438,55 +5438,55 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "The CW",
-            "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+            "logo": "https://image.tmdb.org/t/p/original/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
           },
           {
             "name": "Pluto TV",
-            "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+            "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -5545,15 +5545,15 @@
         "providers": [
           {
             "name": "TNT",
-            "logo": "https://image.tmdb.org/t/p/original/6cgMswJ1yXtJLP1uJhM476h2WTH.png"
+            "logo": "https://image.tmdb.org/t/p/original/fDguQ0cx862upPkZGpnX4MBAdPV.png"
           },
           {
             "name": "TBS",
-            "logo": "https://image.tmdb.org/t/p/original/8MX4rbkjJUf2NMb2ZVwHq0IATJf.png"
+            "logo": "https://image.tmdb.org/t/p/original/rjWg8HVRMuJpznrlD8r28dbMEYi.png"
           },
           {
             "name": "tru TV",
-            "logo": "https://image.tmdb.org/t/p/original/sksAwn7y5P55CNGZ2znVuwLNM8S.png"
+            "logo": "https://image.tmdb.org/t/p/original/1A9hg2zYTkr56N9rydlf6Y6gex0.png"
           }
         ]
       }
@@ -5581,7 +5581,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -5668,11 +5668,11 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           }
         ]
       }
@@ -5699,7 +5699,7 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           }
         ]
       }
@@ -5729,11 +5729,11 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -5817,11 +5817,11 @@
         "providers": [
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -5885,23 +5885,23 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           }
         ]
       }
@@ -5930,7 +5930,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -5957,7 +5957,7 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           }
         ]
       }
@@ -5986,11 +5986,11 @@
         "providers": [
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -6071,11 +6071,11 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -6102,7 +6102,7 @@
         "providers": [
           {
             "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           }
         ]
       }
@@ -6157,11 +6157,11 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           }
         ]
       }
@@ -6188,7 +6188,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -6216,11 +6216,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+            "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
           }
         ]
       }
@@ -6248,11 +6248,11 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -6282,55 +6282,55 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Shout! Factory Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/ydhPmamP2uIMipgq8qIEfmcw2hT.png"
+            "logo": "https://image.tmdb.org/t/p/original/9Wk3LUELKApZulFn5Dgy3LHA0k5.png"
           },
           {
             "name": "The CW",
-            "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+            "logo": "https://image.tmdb.org/t/p/original/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           },
           {
             "name": "Pluto TV",
-            "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+            "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
           },
           {
             "name": "Shout! Factory TV",
-            "logo": "https://image.tmdb.org/t/p/original/ezTLm8lPMse9QRKTYInPOBD2jUM.png"
+            "logo": "https://image.tmdb.org/t/p/original/dkvwS5QdsJoLx5gruvLzYRdyZgd.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -6360,7 +6360,7 @@
         "providers": [
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -6390,11 +6390,11 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           }
         ]
       }
@@ -6424,15 +6424,15 @@
         "providers": [
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -6545,19 +6545,19 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "MGM Plus",
-            "logo": "https://image.tmdb.org/t/p/original/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+            "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "Paramount+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/bxX0YVOCY7bI85BKRlJAAQ2EjUR.png"
+            "logo": "https://image.tmdb.org/t/p/original/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
           }
         ]
       }
@@ -6654,7 +6654,7 @@
         "providers": [
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           }
         ]
       }
@@ -6684,7 +6684,7 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           }
         ]
       }
@@ -6711,15 +6711,15 @@
         "providers": [
           {
             "name": "Britbox Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/r5LXOt96llVEmgwAQeheJuxUaMR.png"
+            "logo": "https://image.tmdb.org/t/p/original/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
           },
           {
             "name": "Wonder Project Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/q44PU5iFUrxhOLKW19BrPuEN6Go.png"
+            "logo": "https://image.tmdb.org/t/p/original/meca2npffcVzWPiwbL2RZhnFUfN.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -6809,11 +6809,11 @@
         "providers": [
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+            "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
           }
         ]
       }
@@ -6883,27 +6883,27 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "MGM Plus",
-            "logo": "https://image.tmdb.org/t/p/original/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+            "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
           },
           {
             "name": "Starz",
-            "logo": "https://image.tmdb.org/t/p/original/h25xjouKmiSmFiiqw0aDXbxGZo7.png"
+            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -6932,7 +6932,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -7137,11 +7137,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -7171,23 +7167,23 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "HBO Max Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            "logo": "https://image.tmdb.org/t/p/original/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
           },
           {
             "name": "FXNow",
-            "logo": "https://image.tmdb.org/t/p/original/a7ZF6Ng3d6KDMylLUMH1OjAeTqW.png"
+            "logo": "https://image.tmdb.org/t/p/original/hKMr0q8EBEKh9BbMwlvZMHuf2FL.png"
           }
         ]
       }
@@ -7217,7 +7213,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -7247,7 +7243,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -7277,15 +7273,15 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -7313,11 +7309,11 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Cinemax Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/vJBXVX2REOqNrWlwgnBuQX4pQK6.png"
+            "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
           }
         ]
       }
@@ -7347,7 +7343,7 @@
         "providers": [
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -7377,11 +7373,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -7445,51 +7437,51 @@
         "providers": [
           {
             "name": "Night Flight Plus",
-            "logo": "https://image.tmdb.org/t/p/original/acUxuVlP96MVPbUdxdGu0pUHTht.png"
+            "logo": "https://image.tmdb.org/t/p/original/mGXUqpxgLt2Ikk0N43y24tbAiNJ.png"
           },
           {
             "name": "FlixFling",
-            "logo": "https://image.tmdb.org/t/p/original/hkw2s2Su8EyifB9EbbQP64Fj1xA.png"
+            "logo": "https://image.tmdb.org/t/p/original/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png"
           },
           {
             "name": "Darkroom",
-            "logo": "https://image.tmdb.org/t/p/original/naf5wQA91UCj0OetKOEYZgWZLqe.png"
+            "logo": "https://image.tmdb.org/t/p/original/5xMSwtgON8LE017cwGgYALZzIla.png"
           },
           {
             "name": "Retrocrush",
-            "logo": "https://image.tmdb.org/t/p/original/pqXjcTVXpOVHF3IfWo9siRZkLXo.png"
+            "logo": "https://image.tmdb.org/t/p/original/4iwygwiUGUVzgzIw2z952oTjvzr.png"
           },
           {
             "name": "ARROW",
-            "logo": "https://image.tmdb.org/t/p/original/uVhUzKH7taAxHZGrRMZ4IqIbQxe.png"
+            "logo": "https://image.tmdb.org/t/p/original/9cOFwmNHSSwgq9h41mhO3FugEp7.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Cineverse",
-            "logo": "https://image.tmdb.org/t/p/original/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
+            "logo": "https://image.tmdb.org/t/p/original/1A3euQoORew1edi5NQINpt5OQR9.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -7518,43 +7510,43 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           },
           {
             "name": "MovieSphere+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/9GQLqBo5obK0r3nhZl24BadRKPq.png"
+            "logo": "https://image.tmdb.org/t/p/original/w7cYL8FeVkk9kCXxTw3A3lsUwbS.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "The CW",
-            "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+            "logo": "https://image.tmdb.org/t/p/original/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -7584,7 +7576,7 @@
         "providers": [
           {
             "name": "HiDive",
-            "logo": "https://image.tmdb.org/t/p/original/1743zXk6Hn0afaarNtp6bXVMlsT.png"
+            "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
           }
         ]
       }
@@ -7676,11 +7668,11 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -7740,7 +7732,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -7886,11 +7878,11 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           }
         ]
       }
@@ -7975,19 +7967,19 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
         ]
       }
@@ -8014,11 +8006,11 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -8206,7 +8198,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -8235,11 +8227,11 @@
         "providers": [
           {
             "name": "aha",
-            "logo": "https://image.tmdb.org/t/p/original/i8cMQ9Hw8oDcOO4rV6GYlO7VBDH.png"
+            "logo": "https://image.tmdb.org/t/p/original/lQfufiZGM4PKayHZrWDADGC1aU3.png"
           },
           {
             "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/n6E9OeoQicCDd43PnLsMpVIVYFK.png"
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           }
         ]
       }
@@ -8267,63 +8259,63 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "JustWatch TV Plus",
-            "logo": "https://image.tmdb.org/t/p/original/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+            "logo": "https://image.tmdb.org/t/p/original/wtb68UvVMw1scC2XrOd0ymaf26b.png"
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "Fandor Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/pqV8nzIxmOKVDsDrQ5wCPYuSM5P.png"
+            "logo": "https://image.tmdb.org/t/p/original/9KB5YiwgQ9dpXVd6kaFJYBreccN.png"
           },
           {
             "name": "Cineverse",
-            "logo": "https://image.tmdb.org/t/p/original/rqCIpmrCBpnL6oliak6E1mrq5DD.png"
+            "logo": "https://image.tmdb.org/t/p/original/1A3euQoORew1edi5NQINpt5OQR9.png"
           },
           {
             "name": "JustWatch TV Free",
-            "logo": "https://image.tmdb.org/t/p/original/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
+            "logo": "https://image.tmdb.org/t/p/original/83PO4RY6RRJ7QcnTcax5krlBlL3.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "Pluto TV",
-            "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+            "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -8352,11 +8344,11 @@
         "providers": [
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -8447,11 +8439,11 @@
         "providers": [
           {
             "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/lgxDo2a3iGr617vm1rf0k5Hc8jz.png"
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
         ]
       }
@@ -8479,31 +8471,31 @@
         "providers": [
           {
             "name": "Criterion Channel",
-            "logo": "https://image.tmdb.org/t/p/original/32XVilXkVbrwV96O3N5i0rtuyd6.png"
+            "logo": "https://image.tmdb.org/t/p/original/qRLg7VSbmz2NzrWwW84UgCjcIqo.png"
           },
           {
             "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+            "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
           },
           {
             "name": "Howdy Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+            "logo": "https://image.tmdb.org/t/p/original/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Darkroom",
-            "logo": "https://image.tmdb.org/t/p/original/naf5wQA91UCj0OetKOEYZgWZLqe.png"
+            "logo": "https://image.tmdb.org/t/p/original/5xMSwtgON8LE017cwGgYALZzIla.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           }
         ]
       }
@@ -8553,15 +8545,15 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           }
         ]
       }
@@ -8619,15 +8611,15 @@
         "providers": [
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -8656,15 +8648,15 @@
         "providers": [
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "YouTube TV",
-            "logo": "https://image.tmdb.org/t/p/original/48bVXEIyCLSL9pZUQ7gB9ToyWto.png"
+            "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           }
         ]
       }
@@ -8693,11 +8685,11 @@
         "providers": [
           {
             "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+            "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           }
         ]
       }
@@ -8727,7 +8719,7 @@
         "providers": [
           {
             "name": "Disney Plus",
-            "logo": "https://image.tmdb.org/t/p/original/5eZ872CghnHFLB1j8grszbrx0dx.png"
+            "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           }
         ]
       }
@@ -8799,19 +8791,19 @@
         "providers": [
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Amazon Prime Video Free with Ads",
-            "logo": "https://image.tmdb.org/t/p/original/fuVBtr57kxnYzOILZ38xqSmBeyR.png"
+            "logo": "https://image.tmdb.org/t/p/original/suzvUvpASlZRU5LChkfOFigyzDF.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -8837,11 +8829,11 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -8870,47 +8862,47 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "JustWatch TV Plus",
-            "logo": "https://image.tmdb.org/t/p/original/bSAgNVOaVZcmdts8TZSp0nYxsD3.png"
+            "logo": "https://image.tmdb.org/t/p/original/wtb68UvVMw1scC2XrOd0ymaf26b.png"
           },
           {
             "name": "Magnolia Selects Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/jGDWtSHBVsAAwJbLONwxR0SquXf.png"
+            "logo": "https://image.tmdb.org/t/p/original/wa47u0PUumQhlYISZdjIk6RMIc8.png"
           },
           {
             "name": "Monsters and Nightmares Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/pcSzaYgwXvQaoPYqtrPXu6nrEdW.png"
+            "logo": "https://image.tmdb.org/t/p/original/ftUVvMLk6JXLDfjR8uyDoLnjcjD.png"
           },
           {
             "name": "JustWatch TV Free",
-            "logo": "https://image.tmdb.org/t/p/original/dMMp97ZdEkokwbdjqeM12Xk0acu.png"
+            "logo": "https://image.tmdb.org/t/p/original/83PO4RY6RRJ7QcnTcax5krlBlL3.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Philo",
-            "logo": "https://image.tmdb.org/t/p/original/mfbhzQwmQKjm7bLZPF5CTeu3Ilc.png"
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -8938,7 +8930,7 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           }
         ]
       }
@@ -8964,11 +8956,11 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           }
         ]
       }
@@ -8994,15 +8986,15 @@
         "providers": [
           {
             "name": "MGM Plus",
-            "logo": "https://image.tmdb.org/t/p/original/q63Uzpu7JAs566vA2G23Lk7LcID.png"
+            "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -9065,11 +9057,11 @@
         "providers": [
           {
             "name": "Howdy Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+            "logo": "https://image.tmdb.org/t/p/original/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -9096,7 +9088,7 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           }
         ]
       }
@@ -9155,51 +9147,51 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Starz Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/adymMNlhhLlJl5xccRCrsh3OehD.png"
+            "logo": "https://image.tmdb.org/t/p/original/sEgjFBdkzVeOkt9rwwuHsloMwxq.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           },
           {
             "name": "Shout! Factory Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/ydhPmamP2uIMipgq8qIEfmcw2hT.png"
+            "logo": "https://image.tmdb.org/t/p/original/9Wk3LUELKApZulFn5Dgy3LHA0k5.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           },
           {
             "name": "VIX ",
-            "logo": "https://image.tmdb.org/t/p/original/ieJ55scAVrvboTpeJcZa3JlLIrS.png"
+            "logo": "https://image.tmdb.org/t/p/original/oaXs0EmYVOYYgNoWHjstC5ciysz.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -9227,75 +9219,75 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/a1UIdq5BrkcAxnxcUhFsNbXnxeu.png"
+            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
           {
             "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/yrEwyMzEKdqAoGhaWUARtIxByol.png"
+            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
           },
           {
             "name": "Shout! Factory Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/ydhPmamP2uIMipgq8qIEfmcw2hT.png"
+            "logo": "https://image.tmdb.org/t/p/original/9Wk3LUELKApZulFn5Dgy3LHA0k5.png"
           },
           {
             "name": "Howdy Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/dI7GHS1st3jWH8eW21x5YnJdUFN.png"
+            "logo": "https://image.tmdb.org/t/p/original/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
           },
           {
             "name": "The CW",
-            "logo": "https://image.tmdb.org/t/p/original/6fcYLKQIjGnrswtH7WxjjoSiyy3.png"
+            "logo": "https://image.tmdb.org/t/p/original/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           },
           {
             "name": "Pluto TV",
-            "logo": "https://image.tmdb.org/t/p/original/fN4czqaMQNLeF6sSSIjGbAWzvwK.png"
+            "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -9322,19 +9314,19 @@
         "providers": [
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "HBO Max Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+            "logo": "https://image.tmdb.org/t/p/original/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
           },
           {
             "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/1356slxu4QrHOMrEVDKHJXRo5sW.png"
+            "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
           },
           {
             "name": "Plex",
-            "logo": "https://image.tmdb.org/t/p/original/blAEhvx3XX8sV0fFVFk88FFjubs.png"
+            "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           }
         ]
       }
@@ -9449,19 +9441,19 @@
         "providers": [
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "YouTube Free",
-            "logo": "https://image.tmdb.org/t/p/original/gqaJWT5oFiJyVDojVLYRSFPbhQ1.png"
+            "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Fawesome",
-            "logo": "https://image.tmdb.org/t/p/original/dNF4vWhF3TduWvOyfVxEyTqSNRl.png"
+            "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -9489,15 +9481,15 @@
         "providers": [
           {
             "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/3wF8xISfVlcrc8X3jaa3uMUFGAr.png"
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Paramount Plus Premium",
-            "logo": "https://image.tmdb.org/t/p/original/4N4BMd0Mm0kHAmF7RZgL5lW3cwc.png"
+            "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
             "name": "Kanopy",
-            "logo": "https://image.tmdb.org/t/p/original/cltb8XKan9ierp23ItPmCOcVLRa.png"
+            "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           }
         ]
       }
@@ -9546,11 +9538,11 @@
         "providers": [
           {
             "name": "Sony Pictures Core Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/uNyIRlzYb0Hf7Ix6Q3MKms0ERgA.png"
+            "logo": "https://image.tmdb.org/t/p/original/uLHUS2EcpRZnPt14xSb7PjIj7oN.png"
           },
           {
             "name": "Fandango at Home Free",
-            "logo": "https://image.tmdb.org/t/p/original/wpOt6x0dRxTrIzuBosto4LGd7E9.png"
+            "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           }
         ]
       }
@@ -9657,7 +9649,7 @@
         "providers": [
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       },
@@ -9723,7 +9715,7 @@
         "providers": [
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -9755,35 +9747,35 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -9815,35 +9807,35 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/gtjNBzAoGgUtYzt0UKXmwG34WWL.png"
+            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "The Roku Channel",
-            "logo": "https://image.tmdb.org/t/p/original/b7uhrYJtAe7b1ieJGg705vTbwrX.png"
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
           },
           {
             "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/9dEuvA8wg5TSeFBZlPxSVxFdimJ.png"
+            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           },
           {
             "name": "Amazon MX Player",
-            "logo": "https://image.tmdb.org/t/p/original/46U3TOB3PhVDjA7qaFOuYSaGMiq.png"
+            "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
           }
         ]
       }
@@ -9875,11 +9867,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -9911,11 +9903,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -9947,11 +9939,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -9983,27 +9975,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10035,27 +10027,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10087,27 +10079,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10139,27 +10131,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10191,27 +10183,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10243,27 +10235,27 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Rakuten Viki",
-            "logo": "https://image.tmdb.org/t/p/original/AoNsevRecTdVv4xQEf1oLRGO2yh.png"
+            "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
             "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/oxcvMEkpFb1x4I2xQuRH1yxuJoA.png"
+            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/7thVkhxm23OSYzxtStZINh32wab.png"
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
         ]
       }
@@ -10295,11 +10287,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -10331,11 +10323,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -10367,11 +10359,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -10403,11 +10395,11 @@
         "providers": [
           {
             "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/44uAnmSqvA4yBOdbPWN8YgQHjWm.png"
+            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
         ]
       }
@@ -10503,19 +10495,19 @@
         "providers": [
           {
             "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
             "name": "Crunchyroll",
-            "logo": "https://image.tmdb.org/t/p/original/uFL3c4Cq8M6WoLymlC5Y8bmGytV.png"
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           },
           {
             "name": "Adult Swim",
-            "logo": "https://image.tmdb.org/t/p/original/lEboSJfLzmtWaoLsms0jYBxYqka.png"
+            "logo": "https://image.tmdb.org/t/p/original/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-27T12:12:22.545Z"
+  "updatedAt": "2026-12-27T21:37:54.993Z"
 }
