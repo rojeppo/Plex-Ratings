@@ -5314,6 +5314,10 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -5344,10 +5348,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -8901,6 +8901,10 @@
             "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
+          },
+          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
@@ -9609,10 +9613,6 @@
           {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -10509,5 +10509,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-28T03:31:32.388Z"
+  "updatedAt": "2026-12-28T14:56:09.495Z"
 }
