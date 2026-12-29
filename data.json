@@ -5892,6 +5892,10 @@
             "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
           {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
+          },
+          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           },
@@ -7935,10 +7939,6 @@
             "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
-            "name": "Sling TV",
-            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
-          },
-          {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
           }
@@ -8865,10 +8865,6 @@
             "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
-            "name": "JustWatch TV Plus",
-            "logo": "https://image.tmdb.org/t/p/original/wtb68UvVMw1scC2XrOd0ymaf26b.png"
-          },
-          {
             "name": "Magnolia Selects Amazon Channel",
             "logo": "https://image.tmdb.org/t/p/original/wa47u0PUumQhlYISZdjIk6RMIc8.png"
           },
@@ -9613,6 +9609,10 @@
           {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -10509,5 +10509,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-29T01:19:04.225Z"
+  "updatedAt": "2026-12-29T14:03:27.616Z"
 }
