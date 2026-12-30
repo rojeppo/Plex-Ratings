@@ -5352,6 +5352,10 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -7146,6 +7150,10 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+          },
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -10505,5 +10513,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T13:15:15.842Z"
+  "updatedAt": "2026-12-30T23:00:57.978Z"
 }
