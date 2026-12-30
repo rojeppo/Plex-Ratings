@@ -4681,6 +4681,10 @@
         "link": "https://www.themoviedb.org/movie/155-the-dark-knight/watch?locale=US",
         "providers": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+          },
+          {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           },
@@ -8750,10 +8754,6 @@
             "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
           },
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-          },
-          {
             "name": "Peacock Premium",
             "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
           },
@@ -8895,10 +8895,6 @@
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -9551,7 +9547,7 @@
       "ratingKey": "666386b5fd6f16eefd2f2761",
       "title": "The Hunger Games: Sunrise on the Reaping",
       "year": 2026,
-      "summary": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "summary": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "userRating": 7,
       "ratedAt": 1795386629,
       "studio": "Lionsgate",
@@ -10509,5 +10505,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T03:51:34.818Z"
+  "updatedAt": "2026-12-30T13:15:15.842Z"
 }
