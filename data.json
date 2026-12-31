@@ -2073,6 +2073,36 @@
       }
     },
     {
+      "ratingKey": "32634",
+      "title": "KOWLOON GENERIC ROMANCE",
+      "year": 2025,
+      "summary": "Real estate agents Reiko Kujirai and Hajime Kudo work in the nostalgic Kowloon Walled City. As they spend more time together, Reiko’s feelings for Hajime grow. But when she finds a photo of him and his former fiancée, she’s shocked to see the woman looks exactly like her. Reiko then realizes a chilling truth: she has no memory of her past.",
+      "userRating": 8,
+      "ratedAt": 1798731710,
+      "studio": "Shueisha",
+      "contentRating": null,
+      "duration": 1440000,
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance",
+        "Science Fiction",
+        "Anime"
+      ],
+      "imdbId": "tt33999377",
+      "type": "show",
+      "poster": "posters/32634.jpg",
+      "whereToWatch": {
+        "link": "https://www.themoviedb.org/tv/274069-jiu-long-jieneritkuromansu/watch?locale=US",
+        "providers": [
+          {
+            "name": "Crunchyroll",
+            "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+          }
+        ]
+      }
+    },
+    {
       "ratingKey": "28610",
       "title": "Kubo Won't Let Me Be Invisible",
       "year": 2023,
@@ -7446,10 +7476,6 @@
           {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
-          },
-          {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -8209,6 +8235,10 @@
         "link": "https://www.themoviedb.org/movie/9602-coming-to-america/watch?locale=US",
         "providers": [
           {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
+          },
+          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
           }
@@ -8387,10 +8417,6 @@
           {
             "name": "Kanopy",
             "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-          },
-          {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -9470,10 +9496,6 @@
         "link": "https://www.themoviedb.org/movie/26333-untamed-heart/watch?locale=US",
         "providers": [
           {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-          },
-          {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
@@ -10516,5 +10538,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T13:33:18.456Z"
+  "updatedAt": "2026-12-31T22:53:43.275Z"
 }
