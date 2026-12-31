@@ -4540,6 +4540,10 @@
             "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
           },
           {
+            "name": "Sling TV",
+            "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
+          },
+          {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           }
@@ -4716,6 +4720,10 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/49026-the-dark-knight-rises/watch?locale=US",
         "providers": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+          },
           {
             "name": "HBO Max",
             "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
@@ -5781,6 +5789,28 @@
       }
     },
     {
+      "ratingKey": "37217",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": 2026,
+      "summary": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "userRating": 7,
+      "ratedAt": 1795344011,
+      "studio": "Lionsgate",
+      "contentRating": "PG-13",
+      "duration": 9495658,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Science Fiction",
+        "Fantasy",
+        "Thriller"
+      ],
+      "imdbId": "tt32558705",
+      "type": "movie",
+      "poster": "posters/37217.jpg",
+      "whereToWatch": null
+    },
+    {
       "ratingKey": "23283",
       "title": "I Want to Eat Your Pancreas",
       "year": 2018,
@@ -5996,10 +6026,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/9007-just-like-heaven/watch?locale=US",
         "providers": [
-          {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
-          },
           {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
@@ -7488,6 +7514,10 @@
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
+            "name": "Filmzie",
+            "logo": "https://image.tmdb.org/t/p/original/mWYM01PPElsKzpAVqGWW4Bg6jXr.png"
+          },
+          {
             "name": "Fawesome",
             "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
@@ -8416,8 +8446,8 @@
             "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
-            "name": "AMC+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png"
+            "name": "AMC Plus Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/8H46gJcDHVxOuomEtcuRNeW4xcM.png"
           },
           {
             "name": "YouTube TV",
@@ -8496,10 +8526,6 @@
           {
             "name": "Kanopy",
             "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-          },
-          {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           },
           {
             "name": "Darkroom",
@@ -8869,6 +8895,10 @@
         "link": "https://www.themoviedb.org/movie/399366-el-secreto-de-marrowbone/watch?locale=US",
         "providers": [
           {
+            "name": "Amazon Prime Video",
+            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
             "name": "fuboTV",
             "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
@@ -8995,10 +9025,6 @@
           {
             "name": "Kanopy",
             "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
-          },
-          {
-            "name": "Hoopla",
-            "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
           }
         ]
       }
@@ -9550,29 +9576,6 @@
           }
         ]
       }
-    },
-    {
-      "ratingKey": "666386b5fd6f16eefd2f2761",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": 2026,
-      "summary": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "userRating": 7,
-      "ratedAt": 1795386629,
-      "studio": "Lionsgate",
-      "contentRating": "PG-13",
-      "duration": 9495648,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Science Fiction",
-        "Fantasy",
-        "Thriller"
-      ],
-      "imdbId": "tt32558705",
-      "type": "movie",
-      "poster": "posters/cloud-666386b5fd6f16eefd2f2761.jpg",
-      "whereToWatch": null,
-      "source": "plex-account"
     },
     {
       "ratingKey": "5d776d97ad5437001f7da459",
@@ -10513,5 +10516,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T03:58:04.689Z"
+  "updatedAt": "2026-12-31T13:33:18.456Z"
 }
