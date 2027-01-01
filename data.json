@@ -4840,10 +4840,6 @@
         "link": "https://www.themoviedb.org/movie/350-the-devil-wears-prada/watch?locale=US",
         "providers": [
           {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
           },
@@ -6612,10 +6608,6 @@
         "link": "https://www.themoviedb.org/movie/509-notting-hill/watch?locale=US",
         "providers": [
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-          },
-          {
             "name": "MGM Plus",
             "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
           },
@@ -6682,10 +6674,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/27581-the-other-guys/watch?locale=US",
         "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
           {
             "name": "fuboTV",
             "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
@@ -7206,10 +7194,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -7917,15 +7901,7 @@
       "imdbId": "tt2194499",
       "type": "movie",
       "poster": "posters/11007.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/122906-about-time/watch?locale=US",
-        "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "11082",
@@ -8133,10 +8109,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/55721-bridesmaids/watch?locale=US",
         "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
           {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
@@ -8608,10 +8580,6 @@
         "link": "https://www.themoviedb.org/movie/4771-gone-baby-gone/watch?locale=US",
         "providers": [
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-          },
-          {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
@@ -8809,10 +8777,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/508-love-actually/watch?locale=US",
         "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
           {
             "name": "Peacock Premium",
             "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
@@ -9532,10 +9496,6 @@
         "link": "https://www.themoviedb.org/movie/22947-up-in-the-air/watch?locale=US",
         "providers": [
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-          },
-          {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
           },
@@ -9608,7 +9568,7 @@
       "ratedAt": 1680081111,
       "studio": "Gravier Productions",
       "contentRating": "PG-13",
-      "duration": 5564351,
+      "duration": 5520000,
       "genres": [
         "Comedy",
         "Romance"
@@ -9638,10 +9598,6 @@
           {
             "name": "Plex",
             "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
-          },
-          {
-            "name": "Xumo Play",
-            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -10538,5 +10494,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T04:11:48.399Z"
+  "updatedAt": "2027-01-01T14:00:50.782Z"
 }
