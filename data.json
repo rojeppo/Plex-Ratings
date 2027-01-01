@@ -1192,10 +1192,6 @@
         "link": "https://www.themoviedb.org/tv/88046-yan-yan-no-xiao-fang-dui/watch?locale=US",
         "providers": [
           {
-            "name": "Hulu",
-            "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
-          },
-          {
             "name": "Crunchyroll",
             "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
           }
@@ -1536,10 +1532,6 @@
           {
             "name": "Crunchyroll",
             "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
-          },
-          {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           }
         ]
       }
@@ -2785,10 +2777,6 @@
           {
             "name": "Rakuten Viki",
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
-          },
-          {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
@@ -4365,15 +4353,7 @@
       "imdbId": "tt8115900",
       "type": "movie",
       "poster": "posters/7979.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/629542-the-bad-guys/watch?locale=US",
-        "providers": [
-          {
-            "name": "Netflix",
-            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "1049",
@@ -5352,10 +5332,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -5386,10 +5362,6 @@
           {
             "name": "Disney Plus",
             "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
-          },
-          {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           }
         ]
       }
@@ -7019,10 +6991,6 @@
             "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
-          },
-          {
             "name": "MGM Plus",
             "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
           },
@@ -7524,16 +7492,16 @@
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
-            "name": "Filmzie",
-            "logo": "https://image.tmdb.org/t/p/original/mWYM01PPElsKzpAVqGWW4Bg6jXr.png"
-          },
-          {
             "name": "Fawesome",
             "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
           },
           {
             "name": "Cineverse",
             "logo": "https://image.tmdb.org/t/p/original/1A3euQoORew1edi5NQINpt5OQR9.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -9568,7 +9536,7 @@
       "ratedAt": 1680081111,
       "studio": "Gravier Productions",
       "contentRating": "PG-13",
-      "duration": 5520000,
+      "duration": 5564351,
       "genres": [
         "Comedy",
         "Romance"
@@ -9975,10 +9943,6 @@
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
-          },
-          {
             "name": "Sling TV",
             "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
@@ -10025,10 +9989,6 @@
           {
             "name": "Rakuten Viki",
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
-          },
-          {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
@@ -10079,10 +10039,6 @@
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
-          },
-          {
             "name": "Sling TV",
             "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
@@ -10129,10 +10085,6 @@
           {
             "name": "Rakuten Viki",
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
-          },
-          {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
@@ -10183,10 +10135,6 @@
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
           },
           {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
-          },
-          {
             "name": "Sling TV",
             "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
           }
@@ -10233,10 +10181,6 @@
           {
             "name": "Rakuten Viki",
             "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
-          },
-          {
-            "name": "Tencent Video",
-            "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
           },
           {
             "name": "Sling TV",
@@ -10494,5 +10438,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-01T14:00:50.782Z"
+  "updatedAt": "2027-01-01T22:57:27.006Z"
 }
