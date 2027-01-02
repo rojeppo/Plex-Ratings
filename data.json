@@ -4239,8 +4239,8 @@
             "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
-            "name": "Starz",
-            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           }
         ]
       }
@@ -4904,8 +4904,8 @@
         "link": "https://www.themoviedb.org/movie/9472-dodgeball-a-true-underdog-story/watch?locale=US",
         "providers": [
           {
-            "name": "fuboTV",
-            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+            "name": "Apple TV",
+            "logo": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
           },
           {
             "name": "YouTube TV",
@@ -5083,8 +5083,8 @@
             "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
-            "name": "Starz",
-            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           }
         ]
       }
@@ -5227,6 +5227,10 @@
           {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
+          },
+          {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
           },
           {
             "name": "Tubi TV",
@@ -5529,8 +5533,8 @@
         "link": "https://www.themoviedb.org/movie/14069-shi-okakeru-shao-nu/watch?locale=US",
         "providers": [
           {
-            "name": "HBO Max",
-            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
+            "name": "HBO Max Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
           }
         ]
       }
@@ -5692,6 +5696,36 @@
       }
     },
     {
+      "ratingKey": "34527",
+      "title": "Her Blue Sky",
+      "year": 2019,
+      "summary": "High schooler Aoi dreams of music while living with sister Akane, who gave up Tokyo plans to raise her after their parents died. When musician Dankichi invites Aoi to perform, Shinnosuke returns to town.",
+      "userRating": 9,
+      "ratedAt": 1798884601,
+      "studio": "CloverWorks",
+      "contentRating": "TV-PG",
+      "duration": 6419576,
+      "genres": [
+        "Anime",
+        "Animation",
+        "Drama",
+        "Fantasy",
+        "Music"
+      ],
+      "imdbId": "tt10981202",
+      "type": "movie",
+      "poster": "posters/34527.jpg",
+      "whereToWatch": {
+        "link": "https://www.themoviedb.org/movie/615165-kong-no-qing-sao-zhi-ru-ren-yo/watch?locale=US",
+        "providers": [
+          {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ]
+      }
+    },
+    {
       "ratingKey": "8570",
       "title": "The Holiday",
       "year": 2006,
@@ -5738,19 +5772,7 @@
       "imdbId": "tt0837562",
       "type": "movie",
       "poster": "posters/3365.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/76492-hotel-transylvania/watch?locale=US",
-        "providers": [
-          {
-            "name": "Peacock Premium",
-            "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
-          },
-          {
-            "name": "Peacock Premium Plus",
-            "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "3358",
@@ -6072,15 +6094,7 @@
       "imdbId": "tt1155076",
       "type": "movie",
       "poster": "posters/8925.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/38575-the-karate-kid/watch?locale=US",
-        "providers": [
-          {
-            "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "4253",
@@ -6137,8 +6151,12 @@
         "link": "https://www.themoviedb.org/movie/25195-leap-year/watch?locale=US",
         "providers": [
           {
-            "name": "Starz Apple TV channel",
-            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
+          },
+          {
+            "name": "Starz",
+            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
           }
         ]
       }
@@ -6395,8 +6413,8 @@
         "link": "https://www.themoviedb.org/movie/198663-the-maze-runner/watch?locale=US",
         "providers": [
           {
-            "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
+            "name": "HBO Max",
+            "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
           }
         ]
       }
@@ -6505,10 +6523,6 @@
           {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
-          },
-          {
-            "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -7788,8 +7802,8 @@
             "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
-            "name": "Starz",
-            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
+            "name": "Starz Apple TV channel",
+            "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
           },
           {
             "name": "YouTube Free",
@@ -8051,6 +8065,10 @@
         "link": "https://www.themoviedb.org/movie/335984-blade-runner-2049/watch?locale=US",
         "providers": [
           {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
             "name": "Amazon Prime Video",
             "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           }
@@ -8078,8 +8096,20 @@
         "link": "https://www.themoviedb.org/movie/55721-bridesmaids/watch?locale=US",
         "providers": [
           {
+            "name": "Netflix",
+            "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
+          },
+          {
             "name": "YouTube TV",
             "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
+          },
+          {
+            "name": "Starz",
+            "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
           }
         ]
       }
@@ -8404,10 +8434,6 @@
         "link": "https://www.themoviedb.org/movie/881-a-few-good-men/watch?locale=US",
         "providers": [
           {
-            "name": "Apple TV",
-            "logo": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
-          },
-          {
             "name": "Philo",
             "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
@@ -8523,7 +8549,19 @@
       "imdbId": "tt1568346",
       "type": "movie",
       "poster": "posters/13110.jpg",
-      "whereToWatch": null
+      "whereToWatch": {
+        "link": "https://www.themoviedb.org/movie/65754-the-girl-with-the-dragon-tattoo/watch?locale=US",
+        "providers": [
+          {
+            "name": "Criterion Channel",
+            "logo": "https://image.tmdb.org/t/p/original/qRLg7VSbmz2NzrWwW84UgCjcIqo.png"
+          },
+          {
+            "name": "Sony Pictures Core Amazon Channel",
+            "logo": "https://image.tmdb.org/t/p/original/uLHUS2EcpRZnPt14xSb7PjIj7oN.png"
+          }
+        ]
+      }
     },
     {
       "ratingKey": "11743",
@@ -8684,8 +8722,8 @@
         "link": "https://www.themoviedb.org/movie/50348-the-lincoln-lawyer/watch?locale=US",
         "providers": [
           {
-            "name": "Lionsgate+ Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
           },
           {
             "name": "Fawesome",
@@ -8917,15 +8955,7 @@
       "imdbId": "tt0120772",
       "type": "movie",
       "poster": "posters/13298.jpg",
-      "whereToWatch": {
-        "link": "https://www.themoviedb.org/movie/17127-the-object-of-my-affection/watch?locale=US",
-        "providers": [
-          {
-            "name": "Amazon Prime Video",
-            "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          }
-        ]
-      }
+      "whereToWatch": null
     },
     {
       "ratingKey": "12291",
@@ -8977,8 +9007,16 @@
         "link": "https://www.themoviedb.org/movie/16619-ordinary-people/watch?locale=US",
         "providers": [
           {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+          },
+          {
             "name": "MGM Plus",
             "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
+          },
+          {
+            "name": "Philo",
+            "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
           },
           {
             "name": "Kanopy",
@@ -9381,6 +9419,10 @@
             "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
           },
           {
+            "name": "Xumo Play",
+            "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
+          },
+          {
             "name": "Tubi TV",
             "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
@@ -9428,16 +9470,16 @@
         "link": "https://www.themoviedb.org/movie/26333-untamed-heart/watch?locale=US",
         "providers": [
           {
+            "name": "The Roku Channel",
+            "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
+          },
+          {
             "name": "YouTube Free",
             "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
           },
           {
             "name": "Fawesome",
             "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
-          },
-          {
-            "name": "Tubi TV",
-            "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
           }
         ]
       }
@@ -9463,6 +9505,10 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/22947-up-in-the-air/watch?locale=US",
         "providers": [
+          {
+            "name": "fuboTV",
+            "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+          },
           {
             "name": "Paramount Plus Premium",
             "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
@@ -9516,10 +9562,6 @@
       "whereToWatch": {
         "link": "https://www.themoviedb.org/movie/97630-zero-dark-thirty/watch?locale=US",
         "providers": [
-          {
-            "name": "Sony Pictures Core Amazon Channel",
-            "logo": "https://image.tmdb.org/t/p/original/uLHUS2EcpRZnPt14xSb7PjIj7oN.png"
-          },
           {
             "name": "Fandango at Home Free",
             "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
@@ -10438,5 +10480,5 @@
       }
     }
   ],
-  "updatedAt": "2027-01-02T03:47:39.898Z"
+  "updatedAt": "2027-01-02T12:42:07.434Z"
 }
